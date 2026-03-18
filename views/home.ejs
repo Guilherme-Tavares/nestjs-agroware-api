@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agroware - Beef Cattle Management Solutions</title>
+    <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <h2>🌾 Agroware</h2>
+            </div>
+            <ul class="nav-links">
+                <li><a href="/" class="active">Home</a></li>
+                <li><a href="/about">About</a></li>
+                <li><a href="/contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Success Message -->
+    <% if (typeof message !== 'undefined' && message) { %>
+    <div class="alert-success">
+        <div class="container">
+            <p>✅ <%= message %></p>
+        </div>
+    </div>
+    <% } %>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Agroware Mombasa</h1>
+                <p class="hero-subtitle">The Complete Beef Cattle Management Solution</p>
+                <p class="hero-description">
+                    Powerful offline-first mobile software with cloud synchronization, 
+                    designed specifically for beef cattle ranching operations.
+                </p>
+                <a href="/contact" class="btn btn-primary">Get Started</a>
+                <a href="/about" class="btn btn-secondary">Learn More</a>
+            </div>
+            <div class="hero-image">
+                <!-- Placeholder for product image -->
+                <div class="image-placeholder">
+                    <span>📱</span>
+                    <p>Agroware Mombasa App</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="container">
+            <h2 class="section-title">Key Features</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">🐄</div>
+                    <h3>Cattle Registration</h3>
+                    <p>Complete cattle database with individual animal tracking and herd management capabilities.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📊</div>
+                    <h3>Growth Predictions</h3>
+                    <p>Track and forecast growth with key metrics like Average Daily Gain (ADG) for better decision making.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">💰</div>
+                    <h3>Financial Control</h3>
+                    <p>Monitor expenses and revenues with detailed cost tracking for feed, health care, and agricultural inputs.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🗺️</div>
+                    <h3>Property Mapping</h3>
+                    <p>Define properties, pastures, and areas with touch-anchored points for easy consultation and management.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🌱</div>
+                    <h3>Pasture Rotation</h3>
+                    <p>Optimize grazing with seasonal control and intelligent pasture rotation scheduling.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">💉</div>
+                    <h3>Vaccination Calendar</h3>
+                    <p>Never miss a vaccination date with automated health management and sanitation tracking.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📦</div>
+                    <h3>Batch Management</h3>
+                    <p>Handle cattle restocking and sales efficiently with comprehensive batch tracking.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">☁️</div>
+                    <h3>Cloud Sync</h3>
+                    <p>Work offline and sync automatically when connected. Your data is always safe and accessible.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+        <div class="container">
+            <h2>Ready to Transform Your Ranch?</h2>
+            <p>Join thousands of ranchers who trust Agroware Mombasa for their cattle management needs.</p>
+            <a href="/contact" class="btn btn-primary">Contact Us Today</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Agroware. All rights reserved.</p>
+            <p>Beef Cattle Solutions for Modern Ranching</p>
+        </div>
+    </footer>
+</body>
+</html>
